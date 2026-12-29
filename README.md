@@ -1,5 +1,4 @@
-# Motorola-Signature-27-BootAnimation
-Stock Motorola Signature 27 (wukong) boot animation module for rooted Android devices.
+
 # Motorola Signature 27 Boot Animation (1080p)
 
 Stock **1080p** startup boot animation ported from **Motorola Signature 27 (`wukong`)** and tested on **Motorola Moto G54 5G (`cancunf`)** running **Android 17 AOSP (QPR0)**.
